@@ -1,0 +1,37 @@
+1.create virtual environment 
+    python3 -m venv fastapi-env
+
+2.activate that
+    source fastapi-env/bin/activate
+
+3.pip3 install fastapi
+
+Command for run the server 
+    uvicorn main:app --reload    
+
+
+
+
+Data types
+    int,str
+
+
+Pydantic ---> data validation library for python
+
+
+Document -there is two version
+    1./docs
+    2./redoc
+
+
+pip3 install -r requirements.txt --> install packages from the file 
+
+
+uvicorn main:app --reload           -----> this will run the main.py that present in the root folder
+uvicorn blog.main:app --reload      -----> this will run the main.py that is present inside the blog folder (blog is present inside root)
+
+
+Todos
+    1.Classes in python
+    2.Pydantic why and how to use this in fastapi
+    3.SQL Alchemy ===>ORM used in python to connect with DB
